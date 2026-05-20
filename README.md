@@ -11,6 +11,8 @@ Versión demostrativa de un sistema de gestión para laboratorios clínicos desa
 Laboratorios CMI es una aplicación de escritorio diseñada para optimizar la gestión operativa de un laboratorio clínico.
 
 El sistema permite administrar pacientes, estudios, usuarios, roles, permisos, recibos, etiquetas con códigos de barras y reportes desde una interfaz intuitiva y de uso local.
+User:admin
+password:1234
 
 La versión completa del sistema se encuentra actualmente en uso en un entorno real.
 
