@@ -82,7 +82,8 @@ La versión completa del sistema se encuentra actualmente en uso en un entorno r
 
 La versión demostrativa puede descargarse desde el siguiente enlace:
 
-👉 **[Descargar versión demo](PEGA_AQUI_TU_ENLACE_DE_GOOGLE_DRIVE)**
+👉 [Descargar versión demo](https://drive.google.com/tu-enlace-aqui)
+https://drive.google.com/file/d/1mhNRPe1TyfdMc89prSA5VbIIJ1XS3AJh/view?usp=sharing
 
 ### Características de la demo
 
@@ -97,7 +98,7 @@ La versión demostrativa puede descargarse desde el siguiente enlace:
 **José Neftalí Molina Pérez**
 
 - GitHub: https://github.com/JoseMolina07
-- LinkedIn: https://www.linkedin.com/in/jose-neftali-molina
+- LinkedIn: www.linkedin.com/in/jose-molina2005
 
 ---
 
@@ -106,8 +107,5 @@ La versión demostrativa puede descargarse desde el siguiente enlace:
 © José Neftalí Molina Pérez. Todos los derechos reservados.
 
 Este proyecto se comparte únicamente con fines de demostración y portafolio profesional. No está permitido copiar, modificar o redistribuir el software sin autorización expresa del autor.
-
-👉 [Descargar versión demo](https://drive.google.com/tu-enlace-aqui)
-https://drive.google.com/file/d/1mhNRPe1TyfdMc89prSA5VbIIJ1XS3AJh/view?usp=sharing
 
 # laboratorios-cmi-demo
